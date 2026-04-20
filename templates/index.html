@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form action="/register" method="POST">
+
+Name:<br>
+<input type="text" name="name" required><br><br>
+
+Email:<br>
+<input type="email" name="email" required><br><br>
+
+Mobile Number:<br>
+<input type="text" name="mobile" required><br><br>
+
+Course:<br>
+<select name="course" required>
+    <option value="Python">Python</option>
+    <option value="Java">Java</option>
+    <option value="Machine Learning">Machine Learning</option>
+</select><br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>
